@@ -1,4 +1,5 @@
 // EUI global scope is used for KUI variables till fully deprecated
+@import "global_styling/variables/_monitrax_colors";
 @import "../../../node_modules/@elastic/eui/src/themes/eui/eui_colors_light";
 @import "../../../node_modules/@elastic/eui/src/global_styling/functions/index";
 @import "../../../node_modules/@elastic/eui/src/global_styling/variables/index";

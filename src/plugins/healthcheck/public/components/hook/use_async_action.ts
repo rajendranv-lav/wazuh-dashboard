@@ -1,5 +1,5 @@
 /*
- * Copyright Wazuh
+ * Copyright MonitraX
  * SPDX-License-Identifier: Apache-2.0
  */
 
